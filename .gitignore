@@ -1,10 +1,22 @@
+# Dependencies
 node_modules/
+.pnpm-store/
+
+# Test / coverage
 coverage/
 
+# Logs
 npm-debug.log*
 pnpm-debug.log*
+*.log
 
+# OS
 .DS_Store
 Thumbs.db
 
+# Env
+.env
+.env.*
+
+# clasp（scriptId などローカル紐付け情報を含む）
 .clasp.json
